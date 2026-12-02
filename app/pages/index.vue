@@ -109,140 +109,149 @@
           </p>
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-           <NuxtLink external class="group relative rounded-2xl overflow-hidden cursor-pointer block" style="aspect-ratio:4/3"
-          to="/projets_demo/Site_web_notaire.html"><img alt="Site web Notaire — exemple réalisé par Chirac Dona Michoagan" loading="lazy"
-            decoding="async" data-nimg="fill"
-            class="object-cover transition-transform duration-700 group-hover:scale-105"
-            style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
-            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" src="/assets/businessman-notaire.png">
-          <div
-            class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-black/10 group-hover:from-black/75 transition-all duration-300">
-          </div>
-          <div
-            class="absolute inset-0 rounded-2xl border-2 border-[#0066FF] opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
-          </div>
-          <div class="absolute inset-0 flex flex-col justify-end p-6">
-            <div class="flex items-start justify-between mb-3"><span class="text-3xl">⚖️</span><span
-                class="flex items-center gap-1.5 text-[#0066FF] text-xs font-bold bg-[#0066FF]/10 backdrop-blur-sm border border-[#0066FF]/25 px-3 py-1.5 rounded-full opacity-100 md:opacity-0 md:group-hover:opacity-100 md:translate-y-2 md:group-hover:translate-y-0 transition-all duration-300">Voir
-                l'exemple →</span></div>
-            <h3 class="text-white font-bold text-xl leading-tight mb-1">Notaire</h3>
-            <p class="text-white/55 text-sm leading-snug">Actes authentiques, prise de RDV, image institutionnelle</p>
-          </div>
-        </NuxtLink>
-        <NuxtLink external class="group relative rounded-2xl overflow-hidden cursor-pointer block" style="aspect-ratio:4/3" to="/projets_demo/Site_web_restaurant.html">
-          <img alt="Site web Restaurant — exemple réalisé par Chirac Dona Michoagan" loading="lazy" decoding="async" data-nimg="fill" class="object-cover transition-transform duration-700 group-hover:scale-105" style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" src="/assets/device-with-copy-space-table-with-food.jpg">
-          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-black/10 group-hover:from-black/75 transition-all duration-300">
-          </div>
-          <div
-            class="absolute inset-0 rounded-2xl border-2 border-[#0066FF] opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
-          </div>
-          <div class="absolute inset-0 flex flex-col justify-end p-6">
-            <div class="flex items-start justify-between mb-3"><span class="text-3xl">🍽️</span><span
-                class="flex items-center gap-1.5 text-[#0066FF] text-xs font-bold bg-[#0066FF]/10 backdrop-blur-sm border border-[#0066FF]/25 px-3 py-1.5 rounded-full opacity-100 md:opacity-0 md:group-hover:opacity-100 md:translate-y-2 md:group-hover:translate-y-0 transition-all duration-300">Voir
-                l'exemple →</span></div>
-            <h3 class="text-white font-bold text-xl leading-tight mb-1">Restaurant</h3>
-            <p class="text-white/55 text-sm leading-snug">Réservations en ligne, menu digital, SEO local</p>
-          </div>
-        </NuxtLink>
-        <NuxtLink external class="group relative rounded-2xl overflow-hidden cursor-pointer block" style="aspect-ratio:4/3"
-          to="/projets_demo/Site_web_medecin.html"><img alt="Site web Médecin — exemple réalisé par Chirac Dona Michoagan" loading="lazy"
-            decoding="async" data-nimg="fill"
-            class="object-cover transition-transform duration-700 group-hover:scale-105"
-            style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
-            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" src="/assets/top-view-hands-typing-keyboard.jpg">
-          <div
-            class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-black/10 group-hover:from-black/75 transition-all duration-300">
-          </div>
-          <div
-            class="absolute inset-0 rounded-2xl border-2 border-[#0066FF] opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
-          </div>
-          <div class="absolute inset-0 flex flex-col justify-end p-6">
-            <div class="flex items-start justify-between mb-3"><span class="text-3xl">🩺</span><span
-                class="flex items-center gap-1.5 text-[#0066FF] text-xs font-bold bg-[#0066FF]/10 backdrop-blur-sm border border-[#0066FF]/25 px-3 py-1.5 rounded-full opacity-100 md:opacity-0 md:group-hover:opacity-100 md:translate-y-2 md:group-hover:translate-y-0 transition-all duration-300">Voir
-                l'exemple →</span></div>
-            <h3 class="text-white font-bold text-xl leading-tight mb-1">Médecin</h3>
-            <p class="text-white/55 text-sm leading-snug">Prise de RDV en ligne, confiance patients, SEO local</p>
-          </div>
-        </NuxtLink>
-        <NuxtLink external class="group relative rounded-2xl overflow-hidden cursor-pointer block" style="aspect-ratio:4/3"
-          to="/projets_demo/Site_web_avocat.html"><img alt="Site web Avocat — exemple réalisé par Chirac Dona Michoagan" loading="lazy" decoding="async"
-            data-nimg="fill" class="object-cover transition-transform duration-700 group-hover:scale-105"
-            style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
-            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" src="/assets/image-site-web-avocat.jfif">
-          <div
-            class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-black/10 group-hover:from-black/75 transition-all duration-300">
-          </div>
-          <div
-            class="absolute inset-0 rounded-2xl border-2 border-[#0066FF] opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
-          </div>
-          <div class="absolute inset-0 flex flex-col justify-end p-6">
-            <div class="flex items-start justify-between mb-3"><span class="text-3xl">⚖️</span><span
-                class="flex items-center gap-1.5 text-[#0066FF] text-xs font-bold bg-[#0066FF]/10 backdrop-blur-sm border border-[#0066FF]/25 px-3 py-1.5 rounded-full opacity-100 md:opacity-0 md:group-hover:opacity-100 md:translate-y-2 md:group-hover:translate-y-0 transition-all duration-300">Voir
-                l'exemple →</span></div>
-            <h3 class="text-white font-bold text-xl leading-tight mb-1">Avocat</h3>
-            <p class="text-white/55 text-sm leading-snug">Image professionnelle, prise de contact, référencement</p>
-          </div>
-        </NuxtLink>
-        <NuxtLink external class="group relative rounded-2xl overflow-hidden cursor-pointer block" style="aspect-ratio:4/3"
-          to="/projets_demo/Site_web_mecanicien.html"><img alt="Site web Mécanicien — exemple réalisé par Chirac Dona Michoagan" loading="lazy"
-            decoding="async" data-nimg="fill"
-            class="object-cover transition-transform duration-700 group-hover:scale-105"
-            style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
-            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" src="/assets/mechanic-with-spanners-pockets.jpg">
-          <div
-            class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-black/10 group-hover:from-black/75 transition-all duration-300">
-          </div>
-          <div
-            class="absolute inset-0 rounded-2xl border-2 border-[#0066FF] opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
-          </div>
-          <div class="absolute inset-0 flex flex-col justify-end p-6">
-            <div class="flex items-start justify-between mb-3"><span class="text-3xl">🔧</span><span
-                class="flex items-center gap-1.5 text-[#0066FF] text-xs font-bold bg-[#0066FF]/10 backdrop-blur-sm border border-[#0066FF]/25 px-3 py-1.5 rounded-full opacity-100 md:opacity-0 md:group-hover:opacity-100 md:translate-y-2 md:group-hover:translate-y-0 transition-all duration-300">Voir
-                l'exemple →</span></div>
-            <h3 class="text-white font-bold text-xl leading-tight mb-1">Mécanicien</h3>
-            <p class="text-white/55 text-sm leading-snug">Devis en ligne, avis clients, référencement local</p>
-          </div>
-        </NuxtLink>
-        <NuxtLink external class="group relative rounded-2xl overflow-hidden cursor-pointer block" style="aspect-ratio:4/3"
-          to="/projets_demo/Site_web_fleuriste.html"><img alt="Site web Fleuriste — exemple réalisé par Antoine Gueguen" loading="lazy"
-            decoding="async" data-nimg="fill"
-            class="object-cover transition-transform duration-700 group-hover:scale-105"
-            style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
-            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" src="/assets/vase-with-message-love.jpg">
-          <div
-            class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-black/10 group-hover:from-black/75 transition-all duration-300">
-          </div>
-          <div
-            class="absolute inset-0 rounded-2xl border-2 border-[#0066FF] opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
-          </div>
-          <div class="absolute inset-0 flex flex-col justify-end p-6">
-            <div class="flex items-start justify-between mb-3"><span class="text-3xl">🌸</span><span
-                class="flex items-center gap-1.5 text-[#0066FF] text-xs font-bold bg-[#0066FF]/10 backdrop-blur-sm border border-[#0066FF]/25 px-3 py-1.5 rounded-full opacity-100 md:opacity-0 md:group-hover:opacity-100 md:translate-y-2 md:group-hover:translate-y-0 transition-all duration-300">Voir
-                l'exemple →</span></div>
-            <h3 class="text-white font-bold text-xl leading-tight mb-1">Fleuriste</h3>
-            <p class="text-white/55 text-sm leading-snug">Commande en ligne, galerie produits, SEO local</p>
-          </div>
-        </NuxtLink>
-        <NuxtLink external class="group relative rounded-2xl overflow-hidden cursor-pointer block" style="aspect-ratio:4/3"
-          to="/projets_demo/Site_web_concessionnaire.html"><img alt="Site web Concessionnaire — exemple réalisé par Antoine Gueguen" loading="lazy"
-            decoding="async" data-nimg="fill"
-            class="object-cover transition-transform duration-700 group-hover:scale-105"
-            style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
-            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" src="/assets/voiture-location.jfif">
-          <div
-            class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-black/10 group-hover:from-black/75 transition-all duration-300">
-          </div>
-          <div
-            class="absolute inset-0 rounded-2xl border-2 border-[#0066FF] opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
-          </div>
-          <div class="absolute inset-0 flex flex-col justify-end p-6">
-            <div class="flex items-start justify-between mb-3"><span class="text-3xl">🚗</span><span
-                class="flex items-center gap-1.5 text-[#0066FF] text-xs font-bold bg-[#0066FF]/10 backdrop-blur-sm border border-[#0066FF]/25 px-3 py-1.5 rounded-full opacity-100 md:opacity-0 md:group-hover:opacity-100 md:translate-y-2 md:group-hover:translate-y-0 transition-all duration-300">Voir
-                l'exemple →</span></div>
-            <h3 class="text-white font-bold text-xl leading-tight mb-1">Concessionnaire</h3>
-            <p class="text-white/55 text-sm leading-snug">Catalogue véhicules en ligne, leads qualifiés</p>
-          </div>
-        </NuxtLink>
+          <NuxtLink external class="group relative rounded-2xl overflow-hidden cursor-pointer block"
+            style="aspect-ratio:4/3" to="/projets_demo/Site_web_notaire.html"><img
+              alt="Site web Notaire — exemple réalisé par Chirac Dona Michoagan" loading="lazy" decoding="async"
+              data-nimg="fill" class="object-cover transition-transform duration-700 group-hover:scale-105"
+              style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" src="/assets/businessman-notaire.png">
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-black/10 group-hover:from-black/75 transition-all duration-300">
+            </div>
+            <div
+              class="absolute inset-0 rounded-2xl border-2 border-[#0066FF] opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
+            </div>
+            <div class="absolute inset-0 flex flex-col justify-end p-6">
+              <div class="flex items-start justify-between mb-3"><span class="text-3xl">⚖️</span><span
+                  class="flex items-center gap-1.5 text-[#0066FF] text-xs font-bold bg-[#0066FF]/10 backdrop-blur-sm border border-[#0066FF]/25 px-3 py-1.5 rounded-full opacity-100 md:opacity-0 md:group-hover:opacity-100 md:translate-y-2 md:group-hover:translate-y-0 transition-all duration-300">Voir
+                  l'exemple →</span></div>
+              <h3 class="text-white font-bold text-xl leading-tight mb-1">Notaire</h3>
+              <p class="text-white/55 text-sm leading-snug">Actes authentiques, prise de RDV, image institutionnelle</p>
+            </div>
+          </NuxtLink>
+          <NuxtLink external class="group relative rounded-2xl overflow-hidden cursor-pointer block"
+            style="aspect-ratio:4/3" to="/projets_demo/Site_web_restaurant.html">
+            <img alt="Site web Restaurant — exemple réalisé par Chirac Dona Michoagan" loading="lazy" decoding="async"
+              data-nimg="fill" class="object-cover transition-transform duration-700 group-hover:scale-105"
+              style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              src="/assets/device-with-copy-space-table-with-food.jpg">
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-black/10 group-hover:from-black/75 transition-all duration-300">
+            </div>
+            <div
+              class="absolute inset-0 rounded-2xl border-2 border-[#0066FF] opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
+            </div>
+            <div class="absolute inset-0 flex flex-col justify-end p-6">
+              <div class="flex items-start justify-between mb-3"><span class="text-3xl">🍽️</span><span
+                  class="flex items-center gap-1.5 text-[#0066FF] text-xs font-bold bg-[#0066FF]/10 backdrop-blur-sm border border-[#0066FF]/25 px-3 py-1.5 rounded-full opacity-100 md:opacity-0 md:group-hover:opacity-100 md:translate-y-2 md:group-hover:translate-y-0 transition-all duration-300">Voir
+                  l'exemple →</span></div>
+              <h3 class="text-white font-bold text-xl leading-tight mb-1">Restaurant</h3>
+              <p class="text-white/55 text-sm leading-snug">Réservations en ligne, menu digital, SEO local</p>
+            </div>
+          </NuxtLink>
+          <NuxtLink external class="group relative rounded-2xl overflow-hidden cursor-pointer block"
+            style="aspect-ratio:4/3" to="/projets_demo/Site_web_medecin.html"><img
+              alt="Site web Médecin — exemple réalisé par Chirac Dona Michoagan" loading="lazy" decoding="async"
+              data-nimg="fill" class="object-cover transition-transform duration-700 group-hover:scale-105"
+              style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              src="/assets/top-view-hands-typing-keyboard.jpg">
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-black/10 group-hover:from-black/75 transition-all duration-300">
+            </div>
+            <div
+              class="absolute inset-0 rounded-2xl border-2 border-[#0066FF] opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
+            </div>
+            <div class="absolute inset-0 flex flex-col justify-end p-6">
+              <div class="flex items-start justify-between mb-3"><span class="text-3xl">🩺</span><span
+                  class="flex items-center gap-1.5 text-[#0066FF] text-xs font-bold bg-[#0066FF]/10 backdrop-blur-sm border border-[#0066FF]/25 px-3 py-1.5 rounded-full opacity-100 md:opacity-0 md:group-hover:opacity-100 md:translate-y-2 md:group-hover:translate-y-0 transition-all duration-300">Voir
+                  l'exemple →</span></div>
+              <h3 class="text-white font-bold text-xl leading-tight mb-1">Médecin</h3>
+              <p class="text-white/55 text-sm leading-snug">Prise de RDV en ligne, confiance patients, SEO local</p>
+            </div>
+          </NuxtLink>
+          <NuxtLink external class="group relative rounded-2xl overflow-hidden cursor-pointer block"
+            style="aspect-ratio:4/3" to="/projets_demo/Site_web_avocat.html"><img
+              alt="Site web Avocat — exemple réalisé par Chirac Dona Michoagan" loading="lazy" decoding="async"
+              data-nimg="fill" class="object-cover transition-transform duration-700 group-hover:scale-105"
+              style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" src="/assets/image-site-web-avocat.jfif">
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-black/10 group-hover:from-black/75 transition-all duration-300">
+            </div>
+            <div
+              class="absolute inset-0 rounded-2xl border-2 border-[#0066FF] opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
+            </div>
+            <div class="absolute inset-0 flex flex-col justify-end p-6">
+              <div class="flex items-start justify-between mb-3"><span class="text-3xl">⚖️</span><span
+                  class="flex items-center gap-1.5 text-[#0066FF] text-xs font-bold bg-[#0066FF]/10 backdrop-blur-sm border border-[#0066FF]/25 px-3 py-1.5 rounded-full opacity-100 md:opacity-0 md:group-hover:opacity-100 md:translate-y-2 md:group-hover:translate-y-0 transition-all duration-300">Voir
+                  l'exemple →</span></div>
+              <h3 class="text-white font-bold text-xl leading-tight mb-1">Avocat</h3>
+              <p class="text-white/55 text-sm leading-snug">Image professionnelle, prise de contact, référencement</p>
+            </div>
+          </NuxtLink>
+          <NuxtLink external class="group relative rounded-2xl overflow-hidden cursor-pointer block"
+            style="aspect-ratio:4/3" to="/projets_demo/Site_web_mecanicien.html"><img
+              alt="Site web Mécanicien — exemple réalisé par Chirac Dona Michoagan" loading="lazy" decoding="async"
+              data-nimg="fill" class="object-cover transition-transform duration-700 group-hover:scale-105"
+              style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              src="/assets/mechanic-with-spanners-pockets.jpg">
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-black/10 group-hover:from-black/75 transition-all duration-300">
+            </div>
+            <div
+              class="absolute inset-0 rounded-2xl border-2 border-[#0066FF] opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
+            </div>
+            <div class="absolute inset-0 flex flex-col justify-end p-6">
+              <div class="flex items-start justify-between mb-3"><span class="text-3xl">🔧</span><span
+                  class="flex items-center gap-1.5 text-[#0066FF] text-xs font-bold bg-[#0066FF]/10 backdrop-blur-sm border border-[#0066FF]/25 px-3 py-1.5 rounded-full opacity-100 md:opacity-0 md:group-hover:opacity-100 md:translate-y-2 md:group-hover:translate-y-0 transition-all duration-300">Voir
+                  l'exemple →</span></div>
+              <h3 class="text-white font-bold text-xl leading-tight mb-1">Mécanicien</h3>
+              <p class="text-white/55 text-sm leading-snug">Devis en ligne, avis clients, référencement local</p>
+            </div>
+          </NuxtLink>
+          <NuxtLink external class="group relative rounded-2xl overflow-hidden cursor-pointer block"
+            style="aspect-ratio:4/3" to="/projets_demo/Site_web_fleuriste.html"><img
+              alt="Site web Fleuriste — exemple réalisé par Antoine Gueguen" loading="lazy" decoding="async"
+              data-nimg="fill" class="object-cover transition-transform duration-700 group-hover:scale-105"
+              style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" src="/assets/vase-with-message-love.jpg">
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-black/10 group-hover:from-black/75 transition-all duration-300">
+            </div>
+            <div
+              class="absolute inset-0 rounded-2xl border-2 border-[#0066FF] opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
+            </div>
+            <div class="absolute inset-0 flex flex-col justify-end p-6">
+              <div class="flex items-start justify-between mb-3"><span class="text-3xl">🌸</span><span
+                  class="flex items-center gap-1.5 text-[#0066FF] text-xs font-bold bg-[#0066FF]/10 backdrop-blur-sm border border-[#0066FF]/25 px-3 py-1.5 rounded-full opacity-100 md:opacity-0 md:group-hover:opacity-100 md:translate-y-2 md:group-hover:translate-y-0 transition-all duration-300">Voir
+                  l'exemple →</span></div>
+              <h3 class="text-white font-bold text-xl leading-tight mb-1">Fleuriste</h3>
+              <p class="text-white/55 text-sm leading-snug">Commande en ligne, galerie produits, SEO local</p>
+            </div>
+          </NuxtLink>
+          <NuxtLink external class="group relative rounded-2xl overflow-hidden cursor-pointer block"
+            style="aspect-ratio:4/3" to="/projets_demo/Site_web_concessionnaire.html"><img
+              alt="Site web Concessionnaire — exemple réalisé par Antoine Gueguen" loading="lazy" decoding="async"
+              data-nimg="fill" class="object-cover transition-transform duration-700 group-hover:scale-105"
+              style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" src="/assets/voiture-location.jfif">
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-black/10 group-hover:from-black/75 transition-all duration-300">
+            </div>
+            <div
+              class="absolute inset-0 rounded-2xl border-2 border-[#0066FF] opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
+            </div>
+            <div class="absolute inset-0 flex flex-col justify-end p-6">
+              <div class="flex items-start justify-between mb-3"><span class="text-3xl">🚗</span><span
+                  class="flex items-center gap-1.5 text-[#0066FF] text-xs font-bold bg-[#0066FF]/10 backdrop-blur-sm border border-[#0066FF]/25 px-3 py-1.5 rounded-full opacity-100 md:opacity-0 md:group-hover:opacity-100 md:translate-y-2 md:group-hover:translate-y-0 transition-all duration-300">Voir
+                  l'exemple →</span></div>
+              <h3 class="text-white font-bold text-xl leading-tight mb-1">Concessionnaire</h3>
+              <p class="text-white/55 text-sm leading-snug">Catalogue véhicules en ligne, leads qualifiés</p>
+            </div>
+          </NuxtLink>
         </div>
       </div>
     </section>
@@ -307,6 +316,81 @@
             </UCard>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section id="rdv" class="py-24 md:py-32 bg-[#0066FF] relative overflow-hidden">
+      <div class="absolute inset-0 opacity-[0.06] pointer-events-none"
+        style="background-image:radial-gradient(circle, rgba(255,255,255,0.8) 1px, transparent 1px);background-size:32px 32px">
+      </div>
+      <div class="max-w-6xl mx-auto px-6 relative z-10">
+        <div class="text-center mb-16" style="opacity: 1; transform: none;">
+          <p class="text-sm font-bold text-white/60 tracking-widest uppercase mb-3">Simple &amp; rapide</p>
+          <h2 class="font-black text-white mb-4" style="font-size:clamp(2rem, 5vw, 3.5rem)">Lancez votre projet<br>en 3
+            étapes</h2>
+          <p class="text-lg text-white/70 max-w-xl mx-auto">Pas de processus compliqué. Juste une conversation franche.
+          </p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8 mb-14">
+          <div class="relative" style="opacity: 1; transform: none;">
+            <div class="hidden md:block absolute top-7 left-[calc(100%_-_16px)] w-8 h-px bg-white/25"></div>
+            <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-7 h-full">
+              <div class="text-4xl font-black text-white/20 mb-4 leading-none">01</div>
+              <h3 class="font-bold text-white text-lg mb-2">Envoyez un message</h3>
+              <p class="text-white/65 text-sm leading-relaxed">Via le formulaire ou par email — décrivez votre projet en
+                2
+                lignes.</p>
+            </div>
+          </div>
+          <div class="relative" style="opacity: 1; transform: none;">
+            <div class="hidden md:block absolute top-7 left-[calc(100%_-_16px)] w-8 h-px bg-white/25"></div>
+            <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-7 h-full">
+              <div class="text-4xl font-black text-white/20 mb-4 leading-none">02</div>
+              <h3 class="font-bold text-white text-lg mb-2">Appel de découverte</h3>
+              <p class="text-white/65 text-sm leading-relaxed">On fait le point ensemble : vos besoins, vos délais,
+                votre
+                budget. 20 minutes.</p>
+            </div>
+          </div>
+          <div class="relative" style="opacity: 1; transform: none;">
+            <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-7 h-full">
+              <div class="text-4xl font-black text-white/20 mb-4 leading-none">03</div>
+              <h3 class="font-bold text-white text-lg mb-2">Devis gratuit sous 48h</h3>
+              <p class="text-white/65 text-sm leading-relaxed">Un devis clair, sans jargon, sans engagement.</p>
+            </div>
+          </div>
+        </div>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4" style="opacity: 1; transform: none;">
+          <button
+            class="bg-white text-[#0066FF] font-bold px-10 py-4 rounded-xl text-base hover:bg-white/90 transition-all duration-200 shadow-xl flex items-center gap-2 group">Prendre
+            contact<svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor"
+              viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+            </svg></button><a href="mailto:michoaganchiracdona@gmail.com"
+            class="text-white/80 font-medium text-sm hover:text-white transition-colors flex items-center gap-2"><svg
+              class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+              </path>
+            </svg>michoaganchiracdona@gmail.com</a>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-6 mt-10 text-white/50 text-sm" style="opacity: 1;">
+          <span class="flex items-center gap-2"><svg class="w-3.5 h-3.5 text-white/70 flex-shrink-0" fill="currentColor"
+              viewBox="0 0 20 20">
+              <path fill-rule="evenodd"
+                d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                clip-rule="evenodd"></path>
+            </svg>Réponse sous 24h</span><span class="flex items-center gap-2"><svg
+              class="w-3.5 h-3.5 text-white/70 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd"
+                d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                clip-rule="evenodd"></path>
+            </svg>Devis gratuit</span><span class="flex items-center gap-2"><svg
+              class="w-3.5 h-3.5 text-white/70 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd"
+                d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                clip-rule="evenodd"></path>
+            </svg>Sans engagement</span></div>
       </div>
     </section>
 
