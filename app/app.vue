@@ -6,7 +6,7 @@
     <div class="container mx-auto flex justify-between items-center">
       <NuxtLink to="/" class="">
         <!-- drapeau Cap-Vert -->
-        <img src="/assets/image_dona.png" alt="le logo de chirac dona michoagan" class="w-10 h-10 rounded-full" />
+        <img src="/assets/logodechiracdonamichoagan.png" alt="le logo de chirac dona michoagan" class="w-10 h-10 rounded-full" />
       </NuxtLink>
 
       <!-- Menu desktop (affiché uniquement sur les écrans larges) -->

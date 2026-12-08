@@ -72,7 +72,7 @@ export default defineNuxtConfig({
         lang: 'fr',
       },
       link: [
-        { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
+        { rel: 'icon', type: 'image/x-icon', href: '/logodechiracdonamichoagan.png' },
       ],
       charset: 'utf-8',
       // viewport: 'width=device-width, initial-scale=1, maximum-scale=1',
