@@ -1,12 +1,12 @@
 <template>
-  
-  <!-- Debut Header -->
-  <header class="container p-4 bg-[#FFFCF5] dark:bg-gray-800 shadow-2xl sticky top-0 z-50">
-    <div class="container mx-auto flex justify-around items-center">
 
-      <NuxtLink to="/" class="text-xl font-bold flex items-center justify-center gap-2">
+  <!-- Debut Header -->
+  <header class="container p-4 bg-[#FFFCF5] dark:bg-gray-800 shadow-xl sticky top-0 z-50">
+
+    <div class="container mx-auto flex justify-between items-center">
+      <NuxtLink to="/" class="">
         <!-- drapeau Cap-Vert -->
-        <img src="/assets/image_dona.png" class="w-10 h-10 rounded-full" />
+        <img src="/assets/image_dona.png" alt="le logo de chirac dona michoagan" class="w-10 h-10 rounded-full" />
       </NuxtLink>
 
       <!-- Menu desktop (affiché uniquement sur les écrans larges) -->
@@ -114,19 +114,31 @@
         </div>
       </nav>
 
-      <!-- boutton Mode sombre/clair -->
-      <div class="flex items-center space-x-4">
-        <button @click="toggleDarkMode"
-          :class="{ 'p-2 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-full transition-colors flex items-center justify-center': darkMode, }">
-          <UIcon :name="darkMode ? 'i-heroicons-sun' : 'i-heroicons-moon'" class="text-xl" />
+
+      <div class="flex gap-2 items-center">
+        <!-- Bouton de changement de langue -->
+        <button
+          type="button"
+          @click="toggleLanguage"
+          :aria-label="language === 'FR' ? 'Switch to English' : 'Passer en français'"
+          class="rounded-lg p-2 font-semibold text-sm hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors"
+        >
+          {{ language }}
         </button>
+
+      <!-- Icône Mode sombre/clair -->
+        <!-- <div class=""> -->
+          <button type="button" @click="toggleDarkMode" class="cursor-pointer hover:bg-gray-100 dark:hover:bg-gray-700 rounded-xl transition-colors p-2"
+            :class="{ 'hover:bg-gray-100 dark:hover:bg-gray-700 rounded-full transition-colors': darkMode, }">
+            <UIcon :name="darkMode ? 'i-heroicons-sun' : 'i-heroicons-moon'" class="" />
+          </button>
+        <!-- </div> -->
+        <!-- Icône de menu (uniquement sur mobile) -->
+        <div @click="toggleMenu" class="md:hidden cursor-pointer hover:bg-gray-100 dark:hover:bg-gray-700 rounded-xl transition-colors p-2">
+          <UIcon name="i-heroicons-bars-3-solid" class="text-2xl" />
+        </div>
       </div>
 
-
-      <!-- Icône de menu (uniquement sur mobile) -->
-      <div @click="toggleMenu" class="md:hidden cursor-pointer mt-2">
-        <UIcon name="i-heroicons-bars-3-solid" class="w-10 h-10" />
-      </div>
 
       <!-- 1. Backdrop plein écran derrière le menu (z-40) -->
       <div v-show="isMenuOpen" @click="isMenuOpen = false" class="fixed inset-0 z-40 bg-black/40 md:hidden"></div>
@@ -233,7 +245,6 @@
           </ul>
         </nav>
       </div>
-
     </div>
   </header>
   <!-- Fin Header -->
@@ -272,7 +283,8 @@
               </NuxtLink>
             </li>
             <li>
-              <NuxtLink class="text-white/50 text-xs hover:text-white/80 transition-colors" to="/servicesdeveloppementweb">Services
+              <NuxtLink class="text-white/50 text-xs hover:text-white/80 transition-colors"
+                to="/servicesdeveloppementweb">Services
               </NuxtLink>
             </li>
             <li>
@@ -293,13 +305,15 @@
           <p class="text-white/55 text-xs font-semibold uppercase tracking-wider mb-4">Secteurs</p>
           <ul class="space-y-2">
             <li>
-              <NuxtLink external class="text-white/50 text-xs hover:text-white/80 transition-colors" to="/projets_demo/Site_web_restaurant.html" target="_blank" rel="noopener noreferrer">
+              <NuxtLink external class="text-white/50 text-xs hover:text-white/80 transition-colors"
+                to="/projets_demo/Site_web_restaurant.html" target="_blank" rel="noopener noreferrer">
                 Site web
                 restaurant
               </NuxtLink>
             </li>
             <li>
-              <NuxtLink external class="text-white/50 text-xs hover:text-white/80 transition-colors" to="/projets_demo/Site_web_medecin.html" target="_blank" rel="noopener noreferrer">
+              <NuxtLink external class="text-white/50 text-xs hover:text-white/80 transition-colors"
+                to="/projets_demo/Site_web_medecin.html" target="_blank" rel="noopener noreferrer">
                 Site
                 web médecin
               </NuxtLink>
@@ -311,17 +325,20 @@
               </NuxtLink>
             </li>
             <li>
-              <NuxtLink external class="text-white/50 text-xs hover:text-white/80 transition-colors" to="/projets_demo/Site_web_mecanicien.html" target="_blank" rel="noopener noreferrer">Site web
+              <NuxtLink external class="text-white/50 text-xs hover:text-white/80 transition-colors"
+                to="/projets_demo/Site_web_mecanicien.html" target="_blank" rel="noopener noreferrer">Site web
                 mécanicien
               </NuxtLink>
             </li>
             <li>
-              <NuxtLink external class="text-white/50 text-xs hover:text-white/80 transition-colors" to="/projets_demo/Site_web_fleuriste.html" target="_blank" rel="noopener noreferrer">
+              <NuxtLink external class="text-white/50 text-xs hover:text-white/80 transition-colors"
+                to="/projets_demo/Site_web_fleuriste.html" target="_blank" rel="noopener noreferrer">
                 Site web fleuriste
               </NuxtLink>
             </li>
             <li>
-              <NuxtLink external class="text-white/50 text-xs hover:text-white/80 transition-colors" to="/projets_demo/Site_web_concessionnaire.html" target="_blank" rel="noopener noreferrer">
+              <NuxtLink external class="text-white/50 text-xs hover:text-white/80 transition-colors"
+                to="/projets_demo/Site_web_concessionnaire.html" target="_blank" rel="noopener noreferrer">
                 Site web concessionnaire
               </NuxtLink>
             </li>
@@ -362,8 +379,8 @@
         <div class="flex items-center gap-6">
           <NuxtLink class="text-xs text-white/50 hover:text-white/80 transition-colors" to="/mentions-legales">Mentions
             légales </NuxtLink>
-          <NuxtLink class="text-xs text-white/50 hover:text-white/80 transition-colors"
-            to="/confidentialite">Confidentialité </NuxtLink>
+          <NuxtLink class="text-xs text-white/50 hover:text-white/80 transition-colors" to="/confidentialite">
+            Confidentialité </NuxtLink>
 
           <NuxtLink to="https://linkedin.com/in/antoine-gueguen" target="_blank" rel="noopener noreferrer"
             class="text-white/50 hover:text-[#0066FF] transition-colors" aria-label="LinkedIn Antoine Gueguen"><svg
@@ -409,10 +426,21 @@ import ChatBot from "~/components/ChatBot.vue";
 const darkMode = ref(false);
 const showTerminal = ref(false);
 const isMenuOpen = ref(false);
+const language = useCookie("site-language", { default: () => "FR" });
+
+useHead(() => ({
+  htmlAttrs: {
+    lang: language.value.toLowerCase(),
+  },
+}));
 
 const toggleDarkMode = () => {
   darkMode.value = !darkMode.value;
   document.documentElement.classList.toggle("dark", darkMode.value);
+};
+
+const toggleLanguage = () => {
+  language.value = language.value === "FR" ? "EN" : "FR";
 };
 
 const toggleTerminal = () => {
