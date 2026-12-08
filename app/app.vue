@@ -1,7 +1,7 @@
 <template>
 
   <!-- Debut Header -->
-  <header class="container p-4 bg-[#FFFCF5] dark:bg-gray-800 shadow-xl sticky top-0 z-50">
+  <header class="container p-4 bg-[#FFFCF5] dark:bg-gray-800 shadow-xl sticky top-0 z-50 overflow-hidden">
 
     <div class="container mx-auto flex justify-between items-center">
       <NuxtLink to="/" class="">
