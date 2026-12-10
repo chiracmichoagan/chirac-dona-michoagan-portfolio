@@ -361,12 +361,12 @@
           </div>
         </div>
         <div class="flex flex-col sm:flex-row items-center justify-center gap-4" style="opacity: 1; transform: none;">
-          <button
+          <UButton
             class="bg-white text-[#0066FF] font-bold px-10 py-4 rounded-xl text-base hover:bg-white/90 transition-all duration-200 shadow-xl flex items-center gap-2 group">Prendre
             contact<svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor"
               viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
-            </svg></button><a href="mailto:michoaganchiracdona@gmail.com"
+            </svg></UButton><a href="mailto:michoaganchiracdona@gmail.com"
             class="text-white/80 font-medium text-sm hover:text-white transition-colors flex items-center gap-2"><svg
               class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"

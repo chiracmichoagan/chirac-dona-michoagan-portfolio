@@ -1,38 +1,4 @@
 <template>
-  <!-- <header
-    class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 bg-white/80 backdrop-blur-md border-b border-black/6">
-    <div class="max-w-6xl mx-auto px-6 flex items-center justify-between h-16"><a class="relative"
-        aria-label="Antoine Gueguen" href="/"><span class="md:hidden relative block h-8 w-8"><img
-            src="/Logo - Noir.svg" alt="Antoine Gueguen"
-            class="absolute inset-0 h-8 w-8 transition-opacity duration-500 opacity-100"><img src="/Logo - Blanc.svg"
-            alt="" class="absolute inset-0 h-8 w-8 transition-opacity duration-500 opacity-0"></span><span
-          class="hidden md:block relative h-8" style="width: 149px;"><img src="/Logotype - Noir.svg"
-            alt="Antoine Gueguen" width="149" height="32"
-            class="h-8 w-auto transition-opacity duration-500 opacity-100"><img src="/Logotype - Blanc.svg" alt=""
-            width="149" height="32"
-            class="absolute inset-0 h-8 w-auto transition-opacity duration-500 opacity-0"></span></a>
-      <nav class="hidden md:flex items-center gap-7"><a href="/#realisations"
-          class="text-sm font-medium transition-colors duration-500 text-gray-500 hover:text-gray-900">Réalisations</a><a
-          href="/#secteurs"
-          class="text-sm font-medium transition-colors duration-500 text-gray-500 hover:text-gray-900">Mes
-          services</a><a href="/#animations"
-          class="text-sm font-medium transition-colors duration-500 text-gray-500 hover:text-gray-900">Savoir-faire</a><a
-          href="/#estimateur"
-          class="text-sm font-medium transition-colors duration-500 text-gray-500 hover:text-gray-900">Estimation</a><a
-          href="/#apropos"
-          class="text-sm font-medium transition-colors duration-500 text-gray-500 hover:text-gray-900">À propos</a><a
-          href="/#contact"
-          class="text-sm font-medium transition-colors duration-500 text-gray-500 hover:text-gray-900">Contact</a>
-      </nav>
-      <div class="hidden md:flex items-center"><a href="/#contact"
-          class="bg-[#0066FF] text-white text-sm font-semibold px-5 py-2.5 rounded-lg hover:bg-blue-500 active:bg-blue-700 transition-colors duration-200">Me
-          contacter</a></div><button class="md:hidden flex flex-col gap-[5px] p-2 -mr-2" aria-label="Menu"><span
-          class="block w-6 h-[2px] transition-all duration-500 origin-center  bg-gray-900"></span><span
-          class="block w-6 h-[2px] transition-all duration-500  bg-gray-900"></span><span
-          class="block w-6 h-[2px] transition-all duration-500 origin-center  bg-gray-900"></span></button>
-    </div>
-  </header> -->
-  <!-- <main> -->
   <nav class="container my-12 p-4 max-w-6xl mx-auto flex items-center gap-2 text-sm text-gray-600 mb-12"
     aria-label="Fil d'Ariane">
     <NuxtLink class="hover:text-black transition-colors" to="/">
@@ -186,19 +152,19 @@
                 1/4</span></div>
             <h3 class="font-bold text-xl text-[#0A0A0A] mb-1">Quel type de site ?</h3>
             <div class="mb-6"></div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3"><button
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3"><UButton
                 class="p-4 rounded-xl border-2 text-left transition-all duration-200 border-gray-200 hover:border-gray-300"><span
                   class="text-2xl block mb-2">🏠</span><span class="font-medium text-sm text-[#0A0A0A]">Vitrine
-                  simple</span></button><button
+                  simple</span></UButton><UButton
                 class="p-4 rounded-xl border-2 text-left transition-all duration-200 border-gray-200 hover:border-gray-300"><span
                   class="text-2xl block mb-2">🛒</span><span
-                  class="font-medium text-sm text-[#0A0A0A]">E-commerce</span></button><button
+                  class="font-medium text-sm text-[#0A0A0A]">E-commerce</span></UButton><UButton
                 class="p-4 rounded-xl border-2 text-left transition-all duration-200 border-gray-200 hover:border-gray-300"><span
                   class="text-2xl block mb-2">🔄</span><span class="font-medium text-sm text-[#0A0A0A]">Refonte de
-                  site existant</span></button><button
+                  site existant</span></UButton><UButton
                 class="p-4 rounded-xl border-2 text-left transition-all duration-200 border-gray-200 hover:border-gray-300"><span
                   class="text-2xl block mb-2">⚙️</span><span class="font-medium text-sm text-[#0A0A0A]">Application
-                  sur-mesure</span></button></div>
+                  sur-mesure</span></UButton></div>
             <div class="flex gap-3 mt-8"></div>
           </div>
         </div>
@@ -294,75 +260,6 @@
             href="/servicesdeveloppementweb">Voir mes services</a></div> -->
     </div>
   </section>
-  <!-- <footer class="bg-[#0A0A0A] border-t border-white/8">
-      <div class="max-w-6xl mx-auto px-6 pt-12 pb-8">
-        <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-8 mb-10">
-          <div>
-            <p class="text-white/80 font-bold text-sm mb-3">Antoine Gueguen</p>
-            <p class="text-white/55 text-xs leading-relaxed mb-4">Développeur web freelance — création de sites
-              sur-mesure React, Next.js, WordPress. Disponible partout au Bénin en remote.</p><a
-              href="mailto:michoaganchiracdona@gmail.com"
-              class="text-blue-400 text-xs font-medium hover:underline">michoaganchiracdona@gmail.com</a>
-          </div>
-          <div>
-            <p class="text-white/55 text-xs font-semibold uppercase tracking-wider mb-4">Navigation</p>
-            <ul class="space-y-2">
-              <li><a class="text-white/50 text-xs hover:text-white/80 transition-colors" href="/">Accueil</a></li>
-              <li><a class="text-white/50 text-xs hover:text-white/80 transition-colors" href="/a-propos">À propos</a>
-              </li>
-              <li><a class="text-white/50 text-xs hover:text-white/80 transition-colors" href="/services">Services</a>
-              </li>
-              <li><a class="text-white/50 text-xs hover:text-white/80 transition-colors"
-                  href="/realisations">Réalisations</a></li>
-              <li><a class="text-white/50 text-xs hover:text-white/80 transition-colors" href="/tarifs">Tarifs</a></li>
-              <li><a class="text-white/50 text-xs hover:text-white/80 transition-colors" href="/contact">Contact</a>
-              </li>
-            </ul>
-          </div>
-          <div>
-            <p class="text-white/55 text-xs font-semibold uppercase tracking-wider mb-4">Secteurs</p>
-            <ul class="space-y-2">
-              <li><a class="text-white/50 text-xs hover:text-white/80 transition-colors" href="/restaurant">Site web
-                  restaurant</a></li>
-              <li><a class="text-white/50 text-xs hover:text-white/80 transition-colors" href="/medecin">Site web
-                  médecin</a></li>
-              <li><a class="text-white/50 text-xs hover:text-white/80 transition-colors" href="/avocat">Site web
-                  avocat</a></li>
-              <li><a class="text-white/50 text-xs hover:text-white/80 transition-colors" href="/mecanicien">Site web
-                  mécanicien</a></li>
-              <li><a class="text-white/50 text-xs hover:text-white/80 transition-colors" href="/fleuriste">Site web
-                  fleuriste</a></li>
-              <li><a class="text-white/50 text-xs hover:text-white/80 transition-colors" href="/concessionnaire">Site
-                  web concessionnaire</a></li>
-              <li><a class="text-white/50 text-xs hover:text-white/80 transition-colors" href="/permis-bateaux">Permis
-                  bateaux</a></li>
-            </ul>
-          </div>
-          <div>
-            <p class="text-white/55 text-xs font-semibold uppercase tracking-wider mb-4">Guides</p>
-            <ul class="space-y-2">
-              <li><a class="text-white/50 text-xs hover:text-white/80 transition-colors"
-                  href="/guides/freelance-ou-agence-web">Freelance ou agence web ?</a></li>
-            </ul>
-          </div>
-        </div>
-        <div class="border-t border-white/8 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p class="text-xs text-white/50">© 2026 Antoine Gueguen — Développeur Web Freelance | React, Next.js,
-            WordPress | Bénin</p>
-          <div class="flex items-center gap-6"><a class="text-xs text-white/50 hover:text-white/80 transition-colors"
-              href="/mentions-legales">Mentions légales</a><a
-              class="text-xs text-white/50 hover:text-white/80 transition-colors"
-              href="/politique-de-confidentialite">Confidentialité</a><a href="https://linkedin.com/in/antoine-gueguen"
-              target="_blank" rel="noopener noreferrer" class="text-white/50 hover:text-[#0066FF] transition-colors"
-              aria-label="LinkedIn Antoine Gueguen"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-                <path
-                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z">
-                </path>
-              </svg></a></div>
-        </div>
-      </div>
-    </footer> -->
-  <!-- </main> -->
 </template>
 
 <script setup>

@@ -1,7 +1,7 @@
 <template>
   <div class="chat-bot-container">
     <!-- Bouton du chatbot -->
-    <button
+    <UButton
       @click="toggleChat"
       class="chat-bot-button fixed bottom-6 right-6 bg-primary-500 hover:bg-primary-600 text-white rounded-full w-14 h-14 flex items-center justify-center shadow-lg transition-all z-40"
       :class="{ 'rotate-45': isChatOpen }"
@@ -14,7 +14,7 @@
         "
         class="text-2xl"
       />
-    </button>
+    </UButton>
 
     <!-- Fenêtre de chat -->
     <div
@@ -38,12 +38,12 @@
           <h3 class="font-semibold">Assistant Dona</h3>
         </div>
         <div class="flex space-x-2">
-          <button
+          <UButton
             @click="clearChat"
             class="hover:text-gray-200 transition-colors"
           >
             <UIcon name="i-heroicons-trash" class="text-lg" />
-          </button>
+          </UButton>
         </div>
       </div>
 
@@ -94,12 +94,12 @@
             placeholder="Posez-moi une question..."
             class="flex-1 p-2 border border-gray-300 dark:border-gray-600 rounded-l-lg focus:outline-none focus:ring-2 focus:ring-primary-500 dark:bg-gray-700 dark:text-white"
           />
-          <button
+          <UButton
             @click="sendMessage"
             class="bg-primary-500 hover:bg-primary-600 text-white p-2 rounded-r-lg transition-colors"
           >
             <UIcon name="i-heroicons-paper-airplane" class="text-lg" />
-          </button>
+          </UButton>
         </div>
       </div>
     </div>
